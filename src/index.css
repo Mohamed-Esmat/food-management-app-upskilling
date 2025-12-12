@@ -1,0 +1,14 @@
+.auth-container {
+  background-image: url(../src/images/auth-bg.png);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+
+.bg-overlay {
+  background: linear-gradient(
+    45deg,
+    rgb(47, 140, 96, 0.5),
+    rgba(0, 0, 0, 0.988)
+  );
+}
